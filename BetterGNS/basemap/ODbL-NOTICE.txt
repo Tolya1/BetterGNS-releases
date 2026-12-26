@@ -1,0 +1,13 @@
+BetterGNS base map packs (basemap/*.bgm): the roads of the moving maps over Europe, the USA and Canada,
+with their route numbers.
+
+Data (c) OpenStreetMap contributors and Overture Maps Foundation.
+Available under the Open Database License (ODbL) 1.0:
+  https://opendatacommons.org/licenses/odbl/1-0/
+  https://www.openstreetmap.org/copyright
+  https://overturemaps.org
+
+The packs are a Produced Work from the Overture Maps transportation theme (release 2026-12-16.0):
+motorway, trunk, primary and secondary road segments and their route references, simplified and cut
+into 1 x 1 degree tiles. The tools that make them (tools/basemap in the BetterGNS sources) describe
+every step; the derived database is available on request from the BetterGNS author.
