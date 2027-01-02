@@ -1,0 +1,505 @@
+# Changelog
+
+**Load a flight plan from a file.** On the tablet, Manage flight plans, press Load from file and pick a plan from X-Plane's FMS plans folder: it becomes the unit's active flight plan at once.
+
+**Map packs now come with BetterGNS.** The roads of Europe and North America, with their route numbers, are part of the plugin and are updated with it, by the SkunkCrafts Updater or the tablet's own updater. There is nothing to download separately any more. SkunkCrafts compares each file's checksum, so a map that did not change is not downloaded again.
+
+## 1.15.0
+
+- **BetterGNS runs on Linux.** The download has the plugin for Windows and for Linux, and X-Plane takes the right one by itself. It needs glibc 2.35 or newer (Ubuntu 22.04, Debian 12, Fedora 36 or later). Updates come over the tablet or the SkunkCrafts Updater, as on Windows. Linux support is new: please send the logs if something looks wrong.
+- **Email support** on the tablet's Support page starts an email to support@rightbasestudios.com.
+- **Experimental: 3D cockpit frames of BetterGNS's own** for the 530 and the 430, for the Cessna 172 SP and aircraft with the same units in their cockpit. Every key goes in and every knob turns, whether you click it or use a joystick or hardware, and the units look slightly worn.
+- **New Experimental page on the tablet** is where you switch the frames on or off for each aircraft. They are still under active development, so they can have faults and can change with any update. They are off until you switch them on. The aircraft's own frames are kept and come back with Off.
+- **The COM volume knob is the power switch too**, as on the real unit. With the volume at zero, one more click down switches the unit off together with its COM and VLOC radios; turn it up to switch it on again. In a cockpit with BetterGNS frames, turn the knob fully left. To have the volume only, switch it off on the tablet, Realism.
+- **Push the COM volume knob to open the squelch**: you hear the receiver's noise until you push again, useful for setting the volume.
+- **Push the VLOC volume knob for the station's ident**: **ID** stands in the VLOC window while you can hear it. It is the same switch as the NAV button on the audio panel.
+- **Real position error** (tablet, GPS & failures, off by default): the units' position is off by about as much as their accuracy figures say. That is a metre or two with good WAAS and tens of metres with weak signals. The map and the needles of a GPS approach follow it.
+- **New failure, Undetected error**: both units drift off without noticing. There is no warning and LPV stays on, but the approach leads beside the runway and off the glidepath, by a small, medium or large amount. Check it against the runway lights or an ILS.
+- **New tablet layout**: every page is a tab on the left, always one click away, and the rest of the window shows the page. The home screen is gone.
+- **A shorter tablet.** Settings that few needed, or that did the same as another one, are gone:
+  - BetterGNS draws the whole unit, or X-Plane does: one On / Off switch in Unit setup. X-Plane's Direct-To or flight plan page under a BetterGNS screen is no longer offered.
+  - Crossfill and airways are set on the unit itself, AUX Setup.
+  - The screens always have the LCD colours. The 2D banner shows only when there is no screen to type on.
+  - Typing works in typing mode only, which ends after two minutes without a key. Hold-to-type is gone.
+  - The active flight plan is always kept, and every aircraft type has its own stored plans. Shared plans still show until you change one.
+  - GPS start-up, Realistic or Instant, is one setting for the alignment and the WAAS corrections.
+  - Random failures are Off, Rare (one in 100 flight hours) or Often (one in 10).
+  - With real-world jamming on, the spoofing areas are always part of it and the needle follows the false position.
+  - A screen window goes to a monitor with one click, and Check now turns into Install when there is an update.
+  - Support has no bundle button: Send logs keeps a copy in the plugin folder.
+  - Settings files from older versions are brought up to date at the first start.
+- **The Nav data & maps page is gone**: BetterGNS uses the navigation data X-Plane has loaded and reads it at every start, so there is nothing to reload. After a navigation data update, restart X-Plane. The map packs come with the plugin.
+- **The tablet is easier to use.**
+  - Typed text is no longer lost: a click elsewhere saves it. A text that can't be used stays open with the reason. Ctrl+V pastes.
+  - Point at a setting to read what it does, before you change it.
+  - Long pages scroll by dragging, or with the bar at the right. Values have - and + right on them; hold them to go on.
+  - Each group says whether it is for one GPS or for both.
+  - The tablet opens where you left it, in the size you gave it.
+- **Undo load** on the tablet, Flight plans: after loading a file, it puts back the flight plan the unit had before.
+- **The tablet dims at night** with the avionics brightness knob. On Display you can choose a fixed brightness instead, or show the tablet in red.
+- **A GPS failure you set is shown on every page of the tablet**; click it to go to the failures.
+- The tablet takes much less time to draw, above all at 1440p and 4K.
+- **Fixed**: terrain and TAWS alerts on the ground and at takeoff. There are none while a wheel is on the ground, and taking off from or landing at an airport that is not in the flight plan, or a field of your own, no longer raises one.
+- **Fixed**: the brightness of the screen windows was missing from the tablet. It is on Screens, for each unit.
+
+## 1.14.1
+
+- **The WPT pages follow the real unit more closely**, on the 530 and the 430. The runway page draws the map behind the runways, all of them white with their numbers. The frequency page lists ATIS, ground and tower first and marks the ones you can only receive. Cities show the state by two letters and the part of the country ("SALEM OR", "NW USA"), VORs show their class on the 530 too, and lit runways show PCL or FULL TIME. Maps, boxes and texts of the airport, procedure, intersection, navaid and user waypoint pages sit where they belong.
+- **Loading a procedure from the WPT pages**: use the page menu, Load into Active FPL. Load? and Activate? stand on the page only when you came to it from PROC, as on the real unit.
+- **PROC, Select Approach, Arrival or Departure** opens the airport's page with NONE on the 530 too when it has no such procedure.
+- The approach map draws the chosen route thick, the missed approach and the other transitions thin.
+- **The other pages were compared with the real unit in the same way.** Direct-To and waypoint windows write "NW USA" and "SEATTLE WA". The flight plan's title shows the D-> symbol and the waypoint during a direct-to, approach and enroute headers are cyan, and waypoints without values show dashes. The 430's position page has the seconds, and its NAV frequency page five rows. The satellite, vertical navigation, PROC, nearest center and nearest airspace pages have their boxes and texts in place.
+- **Map**: waypoint names are thin, so they cover less of the map; the active flight plan and large airports stay bold. Setup Map? has both: Sml is thin, Med is bold. Runway numbers show more often, the range stands on black, and the pointer is a small flashing arrow.
+- **Terrain page**: one ring around the aircraft and labels on black. TER INHB shows in the annunciator window, and the terrain stays on the page while its alerts are inhibited.
+- **Fixed**: the terrain page's north arrow ran into the COM column when it turned; empty rows of the 430's nearest user waypoints missed the dashes under DIS.
+
+## 1.14.0
+
+- **METAR and TAF pages**: the airport pages have two more after Departures, the airport's weather report and its forecast as text. Scroll a long one with the cursor on and the large knob. With real weather the METARs are X-Plane's own; with other weather, airports with a tower or a weather broadcast get one made of the weather in the simulator. TAFs come from aviationweather.gov when you open the page (only the airport's ident is sent), so they need real weather of the present time and an internet connection. They are on the W units, as on the real ones.
+- **Choose the weather receiver** on the tablet, Realism, for each unit: GDL 69A (the default) receives everything by itself; GDL 49 sends a METAR only when you ask for it (MENU, Request METAR?) and has no TAFs; None hides the weather pages. This replaces Weather datalink among the unit's sensors, and a unit that had it off stays without weather.
+
+## 1.13.0
+
+- **Load a flight plan file**: Manage flight plans on the tablet has Load from file. It opens a Windows file window in X-Plane's Output/FMS plans folder, and the plan you pick replaces the active flight plan of that unit, with its departure, arrival and approach. On a slot's page the same button copies the file into the slot. Files in the old version 3 format load too. For a key or a button: the commands bettergns/gps1/load_plan and bettergns/gps2/load_plan.
+
+## 1.12.10
+
+- **Stored flight plans per aircraft type**: each type, by its ICAO code, keeps its own 19 plans, as each real aircraft's unit does. Your present plans stay and show in every type until you store, change or delete one there; from then on that type has its own copy. To keep the same plans in every aircraft, set Stored plans to Shared by all on the tablet, Manage flight plans. The desktop app picks the type at the top of the page.
+
+## 1.12.9
+
+The AUX pages now look and work much more like the real unit, on the 530 and the 430.
+
+- **Fuel Planning, Trip Planning, RAIM Prediction and Sunrise / Sunset spell a waypoint in the Waypoint Information window**, with its facility, city and position. When several share the ident, ENT lists them with their distances and the page keeps the one you pick; before, it always took the nearest.
+- **Local time everywhere it is chosen**: RAIM Prediction's date and time are local too, and every time carries a small LCL or UTC. The Date / Time page shows seconds, and the offset is set digit by digit, so quarter hours (Nepal, Eucla) work.
+- **Dates are set by day, month and year** instead of a day a click; the RAIM time by its digits.
+- **Create New Checklist? opens an empty checklist** with the cursor on its name. To rename one, open it and turn the large knob back from the first item to the name. The menu has one Sort item, which offers the other order.
+- **New defaults** for a unit without saved settings: Local 24 hour with no offset (the same time as UTC), the generic timer counts down, departure and trip time count from power-on. Your saved settings stay.
+- **Layout**: labels no longer cut by their boxes, pop-up lists at the field they belong to, the version pages in their own layouts, the display levels shown in Auto, the scheduler's message line 20 characters wide.
+- **Page menus** sit two pixels higher in their window, and the field the cursor was on stays visible behind them.
+- **Removed, as the real unit has none**: the User heading reference (it returns to Magnetic), the OTHER airspace alarm, the FDE STATUS box ("RAIM Available, no FDE" says it instead), Use Sensor Data? (CLR on the field, or Restore Defaults?), Trip Planning's Restore Defaults? and the Scheduler's delete menu (CLR on a message, then ENT).
+
+## 1.12.8
+
+- **Seaplane bases no longer cover the map**: water runways were drawn as cyan strips at their real width, which in San Diego's harbor is 3 km. The map now shows a seaplane base by its symbol and name only; its runways are still on the airport's runway page.
+
+## 1.12.7
+
+- **Direct-To on a departure's first legs** opens on the next real waypoint: while flying runway heading or vectors (VNY4 out of KBUR) it offered X-Plane's internal "VECTOR" or altitude point instead of VNY. The same after a missed approach's climb leg.
+
+## 1.12.6
+
+- **The map packs for Europe and North America come with BetterGNS**: no separate download on the tablet. Nav data & maps shows which are installed. If you had removed one or never downloaded it, it is there now. The first update with them is about 45 MB.
+- **What's new on the tablet**: Maintenance, Updates, What's new lists the changes in every version since 1.0.0.
+
+## 1.12.5
+
+- **North America map pack 1.1.0: the main numbered roads, much as the sectional charts show them.** The roads of the USA, Canada and Mexico now come from the US Department of Transportation's North American Roads: interstates, US and state highways, Canadian and Mexican highways, each with its real number. Street names, county routes and historic routes no longer get a shield. The pack is half the size. Update it on the tablet (Maintenance, Nav data & maps).
+- **Without a map pack the maps draw only freeways and railways** from X-Plane's scenery, which cannot tell a highway from a city avenue. For the other highways, download the map pack for Europe or North America.
+- **Heliports are off the maps**, as on the real unit. Helicopter pilots: Setup Map?, Waypoint (430: Airport), Heliport, and choose a range. NRST, Direct-To and the flight plan still know them.
+- **Missed approach waypoints can be removed**: CLR on one of them, then Yes?, as with those before the final approach fix. A holding fix takes its hold with it. The final approach fix and the runway stay, and so does the last waypoint while you are flying to it.
+- **Delete Flight Plan? leaves nothing behind.** With one GNS in the panel and two hardware units, the second unit kept the approach's title and waypoints after the plan was deleted on the first; the first kept showing LPV and SUSP. The next plan now starts clean on both.
+- **"Set course to" on GPS 2 only when a gauge can show its course**: not on a second unit the panel does not have, nor beside a VOR indicator that reads NAV 2 only (Cessna 172, Baron 58).
+- **Selecting an arrival opens the RUNWAY window only when there is a choice**: one runway, or ALL, is filled in and the cursor goes to Load?. X-Plane still gets a runway with every arrival.
+
+## 1.12.4
+
+- **Removing an approach no longer removes the arrival with it.** The arrival's runway went with the approach; X-Plane then showed "DESRWY must be specified before the STAR", dropped the arrival and flew from the last en route waypoint to the airport. The arrival, its runway and the active leg now stay.
+- **With an arrival and an approach loaded, the approach follows the arrival directly**: the destination airport is no longer listed between them, unless you are flying to it. With only an arrival or only an approach it is listed as before.
+- **The runway is always asked for when you select an arrival**, also when there is only one or the arrival is for all runways (ALL). X-Plane now gets a runway with every arrival.
+- **Approach waypoints before the final approach fix can be removed**: CLR on one of them, then Yes?. The final approach fix, the runway and the missed approach stay as they are ("INVALID FPL MODIFICATION"). The waypoint stays out when the plan is loaded again or crossfilled; load the approach again to get it back. If X-Plane does not keep the approach that way, the unit loads the whole approach again and says so.
+- **Activate Vectors-To-Final flies the final approach course**, extended outward from the final approach fix, not a direct line from where you are. X-Plane did not take the OBS mode the unit used for this; it now flies the leg from the approach fix before the final approach fix when that one is on the final course (OBS mode is the second choice). The flight plan page shows the final course for that leg too, and a GPS 2 without an X-Plane GPS behind it does the same.
+- **Direct-To: the course (CRS) can be selected for the waypoint already filled in**, without pressing ENT on its ident first.
+- **The localizer box names the right one of two parallel runways** (CYYZ: ICV is 06R's localizer, not 06L's).
+- **430 easier to read**: V, M and W in the small labels no longer look like Y and H, the VLOC frequencies stand clear of the frame, and the flight plan's name no longer touches the bottom of its box.
+- **King Air C90B: the 430's bottom row (GPS, MSG, page name) is no longer cut off.** The aircraft's glass shows less than X-Plane draws; the screen now fits it, unless you have set your own screen fit for this aircraft.
+
+## 1.12.3
+
+- **Removing a waypoint no longer takes the whole arrival, departure or approach with it**, and the active leg stays. X-Plane drops a procedure when one of its waypoints is taken out (BEFAN5 at CYWG without UDGIK; ILS 31 without the DUTRU before it), so the plan is now changed another way. A departure or arrival that loses a waypoint goes on as plain waypoints, without its title line.
+- The same for a Direct-To to a waypoint off the flight plan, a Direct-To with a course, and a waypoint put in between while a departure or arrival is loaded.
+
+## 1.12.2
+
+- **COM and VLOC volume knobs**: they set the volume of COM 1 and NAV 1 on GPS 1, COM 2 and NAV 2 on GPS 2, also for a unit the panel does not have (hardware bezels) and in the King Air C90, whose audio panel overruled them. On the 2D pop-up: the mouse wheel over the knob, or a click on its right or left side.
+
+## 1.12.1
+
+- **Names of fixes close together no longer cover each other on the maps**: a flight plan or approach waypoint's name goes above its symbol, or left, right or below it where another name, a symbol or a leg is in the way. Zoomed out, the ones without room are left out; the active waypoint is always named.
+- **Names on the maps stay put in flight**: airports, VORs and fixes close together took turns showing their names, and names jumped from one side of a symbol to the other.
+
+## 1.12.0
+
+- **A hold is matched by its place in the approach, not its name**: KRBG VOR-A starts at RBG, has its final approach fix there and holds there after a missed approach. The unit said "Hold direct" at the first pass and "Hold teardrop" at the second, and suspended sequencing there.
+- **Hold entries as on the real unit**: direct up to 110 degrees off the inbound course, a teardrop to 185, parallel to 292. Coming from dead opposite is a teardrop, not a parallel.
+- **Cues into the hold and all the way round it**: the entry for 10 seconds, then the course to fly, then each turn outbound and inbound. There was nothing after the entry's name, which stood there for 30 seconds.
+- **Hold timer**: it starts when a leg starts and shows dashes in the turns. A hold with a published length shows that length instead.
+- **Holds drawn in their real width** above 170 kt (25 degrees of bank, no longer standard rate).
+- **Procedure turns**: the cue for the turn back ("Left to 022"), 48 seconds after the first turn; and at the procedure turn's fix the outbound course, not the final one.
+- **With an approach loaded, the last cue before it is for the leg X-Plane flies next**, to the approach's first fix. It gave the course to the airport and the unit then turned elsewhere.
+- **LNAV on ILS, localizer and VOR approaches**, as on the real unit, from the leg to the final approach fix on; TERM since 1.8.8. The needle keeps X-Plane's own scale there too, 0.3 nm on final, the same as the HSI. The GPS is still for monitoring only.
+- **530: the approach types are black on green.**
+- **Turn advisories for the last 10 seconds before "now" only**, as on the real unit; the alert half a minute out is gone. **"Next DTK"** is for a route that goes straight on, up to 5 degrees, and counts to the waypoint itself; it said "Left to" or "Right to" with no turn to fly.
+- **No turn called that is not there**: on a new leg the last leg's course could be taken for the start of a turn, and the next cue was lost; the turn into a loaded approach is now followed to its end.
+- **"Arriving at waypoint" at the missed approach point too**, not a countdown to a turn the unit does not make there; there and at the last waypoint for the last 10 seconds.
+- **Flight plan page in flight**: the legs already flown show dashes, DIS on the active leg counts down, and CUM is the distance from the aircraft.
+
+## 1.11.4
+
+- **LPV shows from the start of the leg to the final approach fix** (LNAV, LP and the others too), however long that leg is, and at once on vectors. It came up 2 nm before the fix. The needle's scale is still X-Plane's.
+- **530: the turn advisories are in small mixed-case letters**, so the long form fits: "Next DTK 230° in 25 sec" instead of "DTK 230° 25 S".
+- **"Left to 230° now" comes about 4 seconds before the turn starts**, no longer just as it starts.
+
+## 1.11.3
+
+- **Send logs to the developer**: Ctrl+A selects the whole text, holding Backspace deletes on, and the text is gone from the box once its report has been sent. A long text shows its last lines, where you are typing.
+- **The tablet's text fields**: a held key repeats there too. With typing mode on, what you type there or in the report goes there, not to the GPS.
+
+## 1.11.2
+
+- **The two units agree in an aircraft with one GNS in its panel** (a second hardware or window unit, SF-260 at KCEC): X-Plane has no GPS for that unit, and it changed legs at its own moments, flew on through the missed approach point while GPS 1 was in SUSP, and had no approach scale. With the same plan and CROSSFILL on Auto at GPS 1, it now shows GPS 1's leg, DTK, needle, scale and SUSP. With another plan it still flies its own, and now suspends at the missed approach point too.
+- **An approach activated on one unit is active on the other**: the other one stayed at an approach only loaded until its final approach fix.
+- **Activate Approach with the approach's first fix also in the route** (KCEC RNAV 12 via WIPOG): the unit went on showing the route's leg to that fix, and could load the plan again and so undo the activation. The approach's own leg is shown and flown.
+- **Crossfill by hand keeps the leg**: the other unit went back to the plan's first leg, a turn of 150 degrees in flight, and dropped the approach. A plan sent during an approach keeps the approach's leg too.
+- **RX** also lights for PilotEdge, xPilot and other plugins' radios; it knew X-Plane's own ATC only.
+
+## 1.11.1
+
+- **430: the map no longer covers the edge of the COM / VLOC column**: on the map, terrain, weather and traffic pages, and while panning, it hid the column's right frame and a sliver of the last frequency digit.
+
+## 1.11.0
+
+- **CDI, DTK and scale are X-Plane's own, on both units**: the unit used to work out its own course and needle, and could disagree with the HSI and the autopilot. All three now show the same line, turns included. The scale changes gradually between ENR, TERM and approach as X-Plane's does, and on an LPV final it narrows towards the runway.
+- **GPS 2's needle**: its TO / FROM, its OBS course and, in OBS and SUSP, its needle were read from values X-Plane never updates.
+- **Direct-To is X-Plane's own**: no extra fix goes into X-Plane's plan any more. Its line starts where the turn to the waypoint ends, so after a large turn the needle begins off centre, on the unit and the HSI alike. The next leg you activate starts at its own fix.
+- **No waypoint skipped**: X-Plane can still show the last waypoint's distance for a moment after a leg change, and the next leg could be left at once (HAMPO, 6.6 nm before it). BetterGNS now changes legs early only when X-Plane should have started its turn and has not.
+- **"Left to 305 now" matches the turn**: the advisory follows X-Plane's own turn, a few seconds earlier than before.
+- **A leg flown from the wrong place is put right**: if X-Plane's course is not the line between the two fixes, the plan is loaded again, once.
+- **Holds**: the needle on the inbound course showed left for right when X-Plane suspended there by itself.
+- **After the self-test** the instruments get back the needles they had.
+- **Tests**: a recorded flight and a stand-in for X-Plane's GPS check course, needle and side on both units at every second of every test flight.
+
+## 1.10.2
+
+- **A departure would not load when its airport was in the plan as a plain position** (CYEG HAMPO2): X-Plane kept the airport as a fix, refused the whole plan with the departure in it, and the plan came back without one. Such an airport is now recognised, in plans read, saved and loaded.
+- **HSI and autopilot off course after a Direct-To**: past the Direct-To's waypoint, the unit showed the right leg but X-Plane's GPS could fly it from where the Direct-To was made: OMROD to IGVUX with the HSI on 114 instead of 122, needle hard over. X-Plane no longer keeps that point.
+- **Long legs are drawn as they are flown**: the map drew a leg as a straight line, which on a long one lies beside the great circle the needle and DTK follow (1.4 nm to the side 25 nm along a 285 nm leg). Map, terrain and weather pages.
+- **The widest map ranges were cut off**: at 1000 to 2000 nm the coastline stopped in a jagged oval round the aircraft and kept being read again. The whole view is there now. Maps across the date line are no longer torn at high latitudes.
+- **A blank ident starts with your region's letters**, as on the real unit: the first turn of the small knob gives K in the US, EG in the UK, CY in Canada. The next turn goes on letter by letter.
+
+## 1.10.1
+
+- **GPS / VLOC is remembered**: units always started in VLOC, X-Plane's own start. Each unit now comes up in the CDI mode it was last used in, GPS the first time. An aircraft that has another source on its HSI is left alone.
+- **Sharp cockpit screens**: the panel's 530 and 430 with crisp pixels. X-Plane gives them a small picture and smooths it when the cockpit enlarges it; BetterGNS can now draw them on larger screens of its own. Switch it on per aircraft: maintenance tablet, Display, Sharp screens, then load the aircraft again. It changes the aircraft's screen files and keeps a backup of each; Off puts them back. Without BetterGNS, or with an older version, the aircraft shows X-Plane's own screens again.
+
+## 1.9.7
+
+- **Auto crossfill no longer loses changes**: a plan changed while the other unit was off, or its window not open yet, never reached it, and neither did a change made within five seconds of a plan arriving from the other unit. Changes are now kept until the other unit can take them. A unit that comes on later takes over the plan being flown, not the other way round. X-Plane's Log.txt says when crossfill is waiting, and why.
+- **The tablet shows units that are only in their own window**: with a hardware 530 / 430 stack on an aircraft with a single 430, it said "GPS 1 430W, GPS 2 none"; now GPS 1 530W and GPS 2 430W, with each one's fix.
+- **No terrain annunciation over the self-test page**: TER N/A covered the OBS line at power-up.
+
+## 1.9.6
+
+- **The unit's needle pointed to the wrong side on legs with a published course** (since 1.8.4): on most approach legs, finals included, and some departure and arrival legs, the CDI on the unit's own screen showed left for right, and so did XTK's L / R. The aircraft's HSI and the autopilot use X-Plane's needle and were right. DTK, BRG and DIS were right too.
+- **The needle on those legs follows the line between the two fixes**: the published course was turned to true with today's magnetic variation, up to a few degrees from the one it was surveyed with (KMRY LOC 28L: 2 degrees, a needle off centre on the localizer).
+- **Sharper screen, the 430 most of all**: X-Plane gives the 430's screen 1.8 texels for each LCD pixel, so letters and straight lines had grey edges and looked soft on the panel. Their strokes now sit on whole texels, on the 530 too.
+- **430 frequencies**: the kHz digits are the smaller ones of the real unit and no longer run into each other.
+
+## 1.9.5
+
+- **No city streets on the map with a map pack**: ordinary avenues were drawn as highways (San Jose at 1.5 nm was full of them). Local highways without a route number are left out now, in North America national roads too. Where the map data has almost no numbers (Norway) all roads stay. The packs you have need no new download.
+
+## 1.9.4
+
+- **Approaches that end at a made-up threshold point load** (CYTR RNAV 06-R, EIDW RNAV 28L T): BetterGNS gave X-Plane that point as the runway, and X-Plane refused the plan.
+- **A DME arc belongs to its own transition**: DTK and the needle followed the arc also from another transition that flies straight to the same fix (LEPA VOR/DME 06L via CDP, LBPD VOR/DME 30 via PDV).
+
+## 1.9.3
+
+- **VOR, RAD and DIS filled in in aircraft that simulate their own NAV receivers** (TorqueSim CJ525): the box stayed blank, with the needle working, because X-Plane gives no station ident there. It now shows the station that receiver hears, and the localizer's airport and runway.
+- **Flight plan page: DTK is the published course where the procedure gives one** (KMRY MRY5: 264 into SHOEY, not the 291 of the straight line from the runway), the same course the needle flies.
+- **Vectors-To-Final flies to the final approach fix on the final**: with a transition that passes over that fix first (KLGB ILS 30 via SLI, KSAN ILS 09 via MZB, KVNY VOR-A via VNY), it went to the first pass and then led away from the airport.
+- **Approaches named after a course instead of a runway load** (ENBN RNAV 085): BetterGNS asked X-Plane for a runway 08 the airport does not have, and X-Plane refused the plan.
+- **A fix passed twice in an approach keeps the right course on each pass**: DTK and the needle used the final's published course on the first pass too.
+- **Turns start in time**: X-Plane goes on to the next leg only about ten seconds before a waypoint, so at speed the autopilot overshot (CJ525 at PXN, a 129 degree turn at 288 kt begun 1 nm out). BetterGNS now activates the next leg where the turn has to start: standard rate, at most 20 degrees of bank, up to 30 on short legs. "Left to 305 now" and the arc on the map use the same figures. In the flight plan, not yet on an approach.
+- **Turn advisories give the published course** of the next leg where the procedure has one.
+- **HSI and unit show the same course**: with an HSI that follows the GPS, the unit now shows X-Plane's course and needle for the leg (CJ525, PXN to KARNN: HSI 304, unit 305). Such an HSI could be taken for one set by hand, which also gave a needless "Set course to" message.
+
+## 1.9.2
+
+- **Departures and arrivals coded for both parallel runways load again** (KMRY MRY5 "28B"): X-Plane refused the plan with "there is no such runway" and dropped the rest of the route. The runway list now offers each of the runways, 28L and 28R.
+
+## 1.9.1
+
+- **The hold symbol and timer start at the holding fix**: on the way to it, the leg is shown as a course to a waypoint; the symbol came up as soon as the fix was next, and the timer up to 15 nm before it (#111).
+- **Terrain alerts tuned to the published standard (ETSO-C151b)**: a descent that levels off at a normal height, and a normal 3 degree landing, raise no more alerts, while a late one still does. The look-ahead covers a corridor that widens with the distance instead of a single line, and a condition has to last a second.
+- **Terrain or TAWS**: choose in Unit setup on the maintenance tablet. SINK RATE, PULL UP and DON'T SINK come only with TAWS, as on the real units; the default is Terrain. SINK RATE and PULL UP now follow the standard's curves and came on far too early before; DON'T SINK goes by the height lost after takeoff.
+- **LOW ALT shows only while Terrain is not working**: with Terrain on, its own alerts do the job. With Terrain inhibited, failed or not available, LOW ALT takes the place of that annunciation (#112).
+- **530: GPS stands on a line of its own under the approach's name** on the approach page, no longer over it (#113).
+- **LPV turns black on yellow while the GPS signal is close to the limits of the approach**: you may go on, but a downgrade to LNAV can follow (#116).
+- **Obstacles**: a mast from 1000 ft above ground, and rays around the top of a lighted one (#117).
+- **430: CONTRAST on the Display page works**, Auto or Manual with a level from 1 to 10 (#59).
+
+## 1.9.0
+
+- **Traffic Watch on the GNS 530**: AUX, Setup 1, Data Field Configuration can now put a small traffic display in the box under the VLOC window, on every page. Track up with rings at 2 and 6 nm; yellow circles are traffic advisories, white diamonds other traffic.
+- **Menus, lists and questions look like the real unit on both sizes**: one bevelled window with a white rim, a white bar on the choice and a scroll bar, over a page dimmed to black. The flight plan menu shows eleven items at once. On the 530, Direct-To and Messages now lie over the page they were opened from.
+- **The best approach of an airport comes from its own procedures** in NRST Airport and on the airport page (ILS, RNV, VOR...), instead of any localizer within 3 nm.
+- **Private airfields are drawn as such** on the map and in lists; they had come out as VORTACs since 1.8.5.
+- **430: cut-off and overlapping text fixed** on Flight Timers, Satellite Status, Direct-To, the waypoint window, the lists and the page group in the status bar.
+- **530: the declutter level is readable on the default NAV page**, the flight plan shows six rows and a scroll bar.
+- **Settings open a list**: a turn of the small knob on a unit, alarm, position format, runway surface, COM spacing, data field, timer or satellite page field opens a window on the present value. ENT takes the choice, CLR keeps the old one; nothing changes while you browse.
+- **Setup Map? is a panel at the right with the live map beside it**, so a change can be seen at once. The groups are those of the real units (530: Map, Line/Road, Waypoint, Airspace, City/Other; the 430 has smaller ones), TEXT comes before RNG, and every value has its list. Saved ranges are kept.
+- **ENT on a flight plan waypoint opens its page** with Done?; ENT on Done? or CLR goes back to the row. From NRST, the plan and the map pointer alike, CRSR takes the cursor off Done? so the other waypoint pages can be read, and Done? stays (#110).
+- **ENT with the map pointer on an open place opens a menu**: Review Airspace? or Create User Wpt?. It used to start a new user waypoint at once.
+- **Direct-To: one click right of the ident is the facility name**, then the city, FPL and NRST; it jumped to Activate? (#114). Cancel Direct-To NAV? is dim when no Direct-To is flown.
+- **Flight plan menu without a cursor**: Activate Leg? and Join Airway? are dim, so MENU, ENT, ENT can no longer activate the first leg by accident.
+- VNAV altitude, offset and vertical speed are set a digit at a time, ENT going on to the next field.
+- The approach list is sorted by type, then runway: ILS first, then RNAV, VOR, NDB.
+- Measure Dist? shows its figures in the strip used for panning, with the same arrow. MENU over the messages leaves them open.
+- **Approach, arrival and departure previews**: water and the range behind them, holds, the missed approach to its hold, no name over another, Load? and Activate? in white.
+- **Map**: an outlined north arrow at the top left, also on Terrain; runways wider than life close in, with a centre line; brighter water; the data fields as boxes on a blue strip.
+- A flight plan of one waypoint, or a Direct-To alone, is named "_____ / KEUF".
+- **AUX pages laid out as on the real unit**: Fuel and Trip Planning in two framed blocks with stacked units, open on point to point when there is no plan; the Scheduler shows its empty places with TYPE, TIME and REMAINING; Checklists counts USED and EMPTY and shows a box to tick by each step.
+- **Sunrise / Sunset for any waypoint and date**, the present position and today until one is chosen.
+- Dates carry the year: 22-DEC-26. Trip Planning has DEP TIME before DEP DATE.
+- The 430 shows the title of every AUX page and full labels, its boxes clear of the edges; VNAV has its title and the stacked f/m unit.
+- Fixed: the keyboard typed a clock time into Trip Planning's date and a speed into its time.
+- The arrival alarm is On or Off with its distance in a field of its own; an alarm switched off had to be turned all the way down.
+- Duplicate waypoints are listed with their kind, symbol, region and distance.
+- **530: more than full scale off course, the CDI shows an arrow to the course and the distance off it**, as the 430 does; in OBS mode the default NAV page shows CRS and the selected course.
+- **After power-up the unit goes from Satellite Status to the Map page by itself** once it has a position (#109). Any key keeps the page.
+- **The self-test page fills the screen** and lists the instrument positions to compare, on the 430 too.
+- VLOC is white and GPS green on the status bar, OBS and SUSP green; INTEG is black on yellow, the turn advisories black on white, and inhibited terrain reads TER INHB everywhere (#115).
+- Data Field Configuration shows one box and an arrow to the field it fills. The 530's flight plan catalog has six rows, and satellites in use are green.
+- **Hardware stacks where the second unit keeps its own plan: Load? on an approach no longer swings the needle** to full scale with a FROM flag; it stays on the enroute leg until the approach is activated (#108).
+- Fixed: a typed number could be undone by digits begun with the knob; ENT on a flight plan row did nothing useful when X-Plane's own screen is kept.
+
+## 1.8.10
+
+- **BetterGNS goes idle in aircraft without a GNS** (glass cockpits, for example): it no longer steps its units, sets GPS failures or the COM/VLOC selection in X-Plane, or takes the keyboard for typing. It wakes up by itself when the aircraft has a GNS or a unit is opened in its own window. The tablet and update checks keep working.
+
+## 1.8.9
+
+- **Fixed a possible crash when an aircraft loads** (new in 1.8.8): the check of the aircraft's 3D objects could end X-Plane on a file name outside the Windows code page, or when the plugin was unloaded during it.
+- **X-Plane's own GPS power is left alone in aircraft without a GNS**: BetterGNS kept switching it off on any side with no unit in the panel. It now changes it only while that side's unit runs in its own window, and puts it back afterwards.
+- **Updates are verified before they are installed**: the archive comes straight from the GitHub release and must match its SHA-256 checksum; a download cut off part way is refused.
+- **Updating works in folders with an apostrophe or brackets in the name.**
+- **Quitting X-Plane during a download no longer risks a crash**: downloads in progress are cancelled and every background task ends before the plugin unloads.
+
+## 1.8.8
+
+- **Auto crossfill: a Direct-To to a fix in the approach now carries over as a Direct-To**: the other unit used to fly Vectors-To-Final to that fix instead (needle on the final course, full scale).
+- **The units follow the avionics master in more aircraft**: X-Plane's avionics switch now powers them whenever the aircraft uses it, even where Plane Maker lists no avionics switch (Thranda C206 and PC-12, Aerobask, AOA T-6 and others). The plugin checks the aircraft's 3D objects at load, and also follows the switch once it has moved. Log.txt says which applies.
+- **On an ILS, localizer or VOR approach the GPS stays in terminal mode**: the annunciator reads TERM and the GPS needle keeps 1.0 nm full scale (monitoring only), instead of LNAV and 0.3 nm. RNAV approaches are unchanged.
+
+## 1.8.7
+
+- **A fix in both the route and the approach** (ZEBED before KMRY and in its ILS 10R): Direct-To or Activate Leg on the approach's row now goes to that copy, the flight plan marks it active, and the cursor stays on it. Every copy is picked by its place in the plan, not its name.
+- **D-> away from the flight plan page** while flying the approach fills in the approach fix you are flying to, not the destination airport, and ENT goes direct to it again.
+- **Deleting the destination airport keeps its approach** in place after the route, with its own fixes.
+- **Approaching a hold fix**, the status bar gives the entry (Hold direct, parallel or teardrop) and no longer an early turn onto the course after the hold.
+- **Activate Leg on an approach fix and Vectors-To-Final from the PROC page** now reach X-Plane as such; before, both became a plain Direct-To.
+
+## 1.8.6
+
+- **Map panning on the 530 looks like the 430's**: an arrow pointer and a black strip over the top of the map (MAP POINTER or the waypoint, bearing, distance, latitude and longitude). The pointer now stops below the strip on both units instead of sliding under it.
+
+## 1.8.5
+
+- **Holds of a loaded procedure suspend sequencing** at the holding fix (SUSP), with the inbound course as the desired track and the needle on it. A hold in lieu of a procedure turn, or a hold to an altitude, goes on by itself after one circuit; any other hold continues until you press OBS. X-Plane's GPS is held on the inbound course, so the autopilot follows it.
+- **Procedure turn reminder**: about a minute outbound past the procedure turn's fix, "Left to" or "Right to" its course appears on the status bar until the turn has begun.
+- **Vectors-To-Final flies the final approach course**, extended outward from the FAF, instead of a direct-to the FAF: the needle stays off centre until you are on final, the map draws the extension, and the HSI and autopilot follow the same course. This includes Activate Approach? on an approach loaded with Vectors, and the other unit's crossfill.
+- **Private airfields** have their own map symbol, a ring with an R, where the navigation data marks them private.
+- **WARN** on the classic units when integrity monitoring catches a position error it cannot exclude, such as a spoofed signal.
+
+## 1.8.4
+
+- **No more CDI / HSI option**: the unit learns what the course pointer of the coupled HSI or CDI does. One that turns with the GPS at each new leg (most glass HSIs) never gets "Set course to"; one the pilot sets gets it after five seconds 10° or more off the desired track. The unit no longer turns the HSI course itself.
+- **Course-to-fix legs of a departure, arrival or approach** show their coded course as the desired track (the leg after a radial intercept, for example), the same course a glass HSI shows.
+- **Activate Approach? on an approach loaded with Vectors** flies direct to the final approach fix, where the flight plan starts the approach, instead of to the final segment's first fix, which the plan does not list (RNAV 04 at 33V went to WUTIK).
+- **The CDI needle is the unit's own**, worked out from the leg it flies, so it agrees with the DTK and bearing on both units. X-Plane's second GPS could put it two dots off on a Direct-To. In OBS and SUSP it is still X-Plane's.
+- **Log.txt** records each unit's desired track, the HSI course and the needles at each new leg, to track down needle differences.
+
+## 1.8.3
+
+- **Active-leg symbols**: procedure turns, DME arcs and holds have left and right forms. A DME arc or radius-to-fix leg and a procedure turn of the loaded approach now show their symbol on their own; a straight-in transition shows none.
+- **Waypoint alerts and turn advisories** look past a fix listed twice in a row (a departure ending where the arrival starts), so they show the real next course.
+
+## 1.8.2
+
+- **Flight plan page**: an ESA column (the leg's en route safe altitude) can be chosen in Change Fields?; the menu lists Parallel Track?, dim, since X-Plane's flight plan has no offset track.
+- **A stored plan's comment comes with it** when it is activated: flight plan 00 shows the comment instead of the first and last waypoints.
+- **No course banner after a Direct-To with a course**, as for any Direct-To.
+- **GPS failure messages** read as the guide lists them: "GPS is not responding" for a failed receiver, "GPS needs service" for the antenna, and "Loss of GPS Navigation" alone with no flight plan. Dead reckoning shows DR on the map, with no message of its own.
+- **The 530W has no Position page**: its NAV group is Default NAV, Map, Traffic, Terrain, NEXRAD, NAVCOM and Satellite Status. The 430 and the classic 530 keep it.
+- **Satellite Status**: satellites used in the position solution are solid green on the 530.
+- **VORTAC and VOR-DME symbols** on the WPT VOR and WPT INT pages.
+- **Default NAV**: with no flight plan the 530's leg line is blank; no stray letter of a map label beside the range; the 430's page menu opens on Change Fields?.
+- **Map**: Restore Defaults? leaves the data fields shown or hidden as they were; Setup Map's OTHER group has a TEXT size for boundaries, rivers / lakes and cities.
+- **Terrain page**: the altitude is shown in 20 ft steps.
+- **Data Field Configuration**: VOR / LOC Data or Configurable Data Fields first, then the data field type.
+- **Self-Test page** shows the selected OBS course.
+- **Flight Timers** opens on Start?, and the criteria read GS>30kt.
+- **Hold entry advisories** read "Hold teardrop", "Hold direct", "Hold parallel".
+- **The classic 530 has no Select Approach Chnl?** (a WAAS feature).
+- **Long messages wrap onto two lines** instead of being cut off ("Waypoint is active and can't be deleted").
+- **Brown-out**: pop-out and external screen windows flicker on a low supply voltage, like the panel screen.
+
+## 1.8.1
+
+- **Digit entry on the AUX pages**: fuel on board (where it can be entered), fuel flow, ground speed, departure time, the timer's count-down, scheduler times and dates, and the minimum runway length are set a digit at a time with the large knob moving along the digits, instead of stepping the whole value. Minimum runway length now goes up to 99,900 ft.
+- **Trip Planning has a departure date**: DEP DATE before DEP TIME; sunrise and sunset are for that date.
+- **Fuel Planning Change Fields?**: the six computed boxes can be rearranged from a list of types; Restore Defaults? puts them back.
+- **Metric units**: density altitude and fuel efficiency follow the distance, altitude and fuel units; vertical speed can be set to metres per second.
+- **COM configuration**: AUX Setup has COM Configuration, 25 kHz or 8.33 kHz channel spacing.
+- **VLOC goes back to COM**: the small-knob selection returns to COM after 30 seconds without input.
+- **MSG returns to the page you were on**, instead of closing the FPL or D-> page.
+- **OBS with no destination**: "OBS not available".
+- **VNAV**: "Approaching target altitude" also on a steep descent or climb; the reference waypoint can be an approach fix.
+- **D-> page**: the NRST list follows the nearest-airport criteria; the large knob reaches the facility and city lines, where spelling searches airports by name or city (now on the 430 too).
+- **WPT VOR and NDB**: the facility and city lines take the cursor and find a station by name or city.
+- **WPT RWY**: a window lists all runways; RNG zooms the map, with its scale shown on both units; the lighting box no longer shows the tower frequency.
+- **WPT APPR**: the WAAS ID and level of service also show for an approach picked from the list.
+- **Duplicate waypoints**: each row shows its region, on the 430 too.
+- **NRST ARTCC**: the small knob steps to the next centre.
+- **Flight plans**: Copy Flight Plan? offers the next empty slot with Yes?; the catalog opens without a cursor; a stored plan's comment is edited on its top line; FPL Change Fields? has a selection list (CLR keeps the column, no duplicate columns); a plan holds at most 31 waypoints ("FPL IS FULL").
+- **Crossfill asks first**: a CROSSFILL window shows the method, what is sent and to which unit, with Initiate Transfer?; AUX Crossfill opens it too.
+- **User waypoints**: new names count up from 0001, idents are at most five characters, and ENT on the panned map creates a waypoint at the pointer.
+- **Map and Default NAV**: auto zoom is off by default; Restore Defaults? on the Default NAV page restores the fields only; the 530's Change Fields? skips the fixed TRK field; Nearest Airport goes from the airport the page shows.
+- **Checklists**: Sort List By Entry? and Sort List By Name?.
+- **Power-up**: OK? goes to the satellite page; Go To Checklists? takes the cursor.
+- **AUX pages**: CLR on a sub-page does nothing (it used to leave the page).
+
+## 1.8.0
+
+- **Cancel Direct-To resumes the closest leg**: the flight plan picks up along the leg nearest the aircraft, not the leg that was active before (often behind you).
+- **Flight plan editing around an approach**: a waypoint typed on the approach's first fix goes in front of the approach. Further into the approach, and CLR on an approach fix, the unit says "INVALID FPL MODIFICATION" instead of adding the waypoint after the missed approach hold or offering to remove the whole approach. Only the approach's title line removes it.
+- **DME arcs and RF legs**: the DTK now turns along the arc and the cross-track is measured from it, not from a straight line between the fixes.
+- **Activate Leg? and D-> twice on approach legs**: they now fly that leg of the approach and activate it, instead of "NO LEG HERE".
+- **No Restart Approach? after the missed approach point**: Activate Approach? goes straight on once the MAP is behind you.
+- **Approach CDI**: "Select VLOC on CDI" at 3 nm before the FAF for an ILS too; no automatic GPS-to-VLOC switch on a localizer back course; oceanic full scale 2.0 nm and missed approach 0.3 nm.
+- **Approach annunciation and LOW ALT**: a WAAS unit shows the approach type (LPV, L/VNAV, LNAV) from the approach's published service instead of "APR". LOW ALT shows on a vertically guided approach flown well below the final approach fix altitude.
+- **Arrival alarm**: only for the final destination (a Direct-To's waypoint or the plan's last), and adjustable up to 99.9.
+- **Airspace alerts are off by default**, as on the real unit. Turn them on per class in AUX Setup.
+- **Flight plan catalog**: after ENT on a stored plan the large knob moves the cursor and CRSR goes back to the catalog. Create New Flight Plan? with all 19 slots used says the catalog is full instead of opening an editor that loses the plan.
+- **Fuel**: fuel on board comes from the aircraft and can't be typed over; a typed fuel flow is only for planning and is no longer kept.
+- **Density altitude**: the TAT field includes the ram rise and the density altitude uses the standard atmosphere, about 500 ft lower than before at 150 kt.
+- **Date with a local time offset**: past midnight the date shown is the next day.
+- **Holding CLR abandons a half-made checklist step or scheduler message**.
+- **WPT pages**: while you spell an ident the whole page follows the matched waypoint; on a new user waypoint, CLR on REF WPT gives P.POS.
+- **530 Default NAV page**: a bearing pointer to the TO waypoint on the compass arc.
+- **Terrain page**: aviation data now shows airports, VORs and NDBs.
+
+## 1.7.3
+
+- **Activate Approach and Direct-To into the approach fly from where you are**: the leg to the first fix now starts at the aircraft, as the GPS flies it. Before, the unit showed the leg from the fix before it (the destination airport or the last enroute fix): a DTK pointing elsewhere, a large cross-track on a unit using BetterGNS's own plan (the second unit of a hardware stack), and the FPL page showed a leg from the airport. The FPL page now shows the D-> symbol on that fix.
+- **DTK and turn advisories follow the approach once it is flown**: the DTK no longer stays on the enroute leg flown before, and the "Next DTK" / "Right to ... in 5 sec" countdowns and "Steep turn ahead" use the approach's next leg instead of the enroute plan's (a countdown to a heading that wasn't the next turn).
+- **The waypoint alert fits its box**: when "Next DTK 221° in 23 sec" is wider than the box (the classic screen font), the short form "DTK 221° 23 S" is shown instead of a cut-off line.
+- **FPL from the PROC page shows the flight plan**: with PROC opened over the FPL page, FPL now goes to the flight plan instead of leaving the procedures page up.
+- **"Set course to" no longer flashes MSG for a 1° change**: the course it asks for moving by a degree is the same message, not a new one.
+
+## 1.7.2
+
+- **Tablet buttons show they were pressed**: a tapped button sinks (a darker face, its label dimmed) while held and for a moment after, so a quick tap that changes nothing visible still shows it landed.
+
+## 1.7.1
+
+- **Map packs go on the map at once**: a pack downloaded, updated or removed on the tablet changes the maps within a second, no X-Plane restart (the roads redraw once).
+- **CLR on the FPL page without a cursor does nothing**: with the cursor taken away (CRSR), CLR no longer asks to remove the waypoint it was last on, so holding CLR to go back to the NAV page leaves the plan alone.
+
+## 1.7.0
+
+- **Loading a departure no longer wipes the flight plan** (issue #7, KMFR JKSN1.OED and others): the plan handed to X-Plane kept the departure runway and SID after the destination, X-Plane refused the whole file ("Expected NUMENR") and the plan was lost. The header now keeps X-Plane's own order.
+- **Map packs: route-number shields for Europe and North America**. A new tablet page (Maintenance, Nav data & maps) downloads a continent's main roads with their route numbers: motorways, interstates, national and regional roads, each with its shield on the map. Each pack is versioned and updated on its own, apart from BetterGNS, and loads the next time X-Plane starts; Remove takes it out again. A download is checked (size, checksum, contents) before it replaces anything, and a pack made for a newer BetterGNS is offered only after you update. Where no pack covers the map, it draws X-Plane's roads as before; railways still come from X-Plane everywhere. Map data © OpenStreetMap contributors and Overture Maps Foundation (ODbL).
+- **Screen windows have their own brightness** (tablet: Screens, "GPS n window brightness", 10 to 150 %): a monitor behind a hardware bezel no longer shares the cockpit screen's level. Until set, it keeps the unit's brightness.
+- **No names cut off at the map's edge**: a name that would run past the map is left out. Names and shields also keep clear of the range and the north mark.
+
+## 1.6.5
+
+- **Map names keep off other waypoints' symbols**: every symbol in view is kept clear before any name is placed, so a name no longer covers a triangle or gets drawn over by one. An airport or VOR whose name has no room above its symbol tries below, right and left; fixes keep to the spot above.
+
+## 1.6.4
+
+- **No dead reckoning at power-up**: a unit switched on with a fix left over from before (the 430 of a hardware stack, say) no longer comes up in DR with a made-up position while its receiver is still acquiring; both units now show the map without a position until their first fix.
+- **Waypoint triangles on roads stay whole**: a nearby label's clean-up no longer cuts black wedges out of a symbol drawn in the road's own colour.
+
+## 1.6.3
+
+- **The map draws several times faster** (issue #16): water, grid and roads are drawn once and put back while the view stays (the unit's map hardly moves between redraws); X-Plane's road network, which arrives as thousands of two-point pieces in a city, is joined into whole roads when a tile loads; waypoint symbols and lines fill faster at high resolution. Flying at 120 kt over Warsaw, a 430's map takes 0.9 ms instead of 7 ms, and 1.6 ms instead of 12 ms in a screen-only window. The picture is unchanged.
+
+## 1.6.2
+
+- **Lighter on the frame rate** (issue #16): each screen is now drawn at 20 Hz, as an LCD refreshes, and shown from its last picture in the frames between; with two or three screens they take turns, one per frame. A screen-only window on a big monitor draws at no more than three times the unit's own resolution and lets the graphics card stretch it, so a 1280x720 map costs about a third of what it did.
+- **Route-number shields on the map**, as the real unit draws them: cyan with dark numbers, a pointed shield for motorways and expressways (interstates), a badge for national routes, a rounded tag for regional and state roads. Each shield sits at a fixed place on its road (where the road crosses a grid line chosen from the map's width), so zooming in adds shields between the ones shown and none moves; motorways win a crowded spot, and waypoints, names and the aircraft stay clear. Shields come from base map packs, which now store each route number with its kind; X-Plane's own roads have no numbers. No pack ships yet.
+
+## 1.6.1
+
+- **Manage flight plans** (tablet) replaces the Flight plan app: the units' 19 stored plans, each with its own page. A slot takes your latest SimBrief plan or a typed route (departure, waypoints, destination; no procedures or airways yet), and can be cleared.
+- The unit's AUX Flight Plan Import page is gone; plans come in through the tablet's stored plans.
+- GPS & failures: the mean time between random failures is a slider, 1 h to 10,000 h.
+- Controls: the typing mode key and the tablet key are set by clicking the box and pressing the key. The key and button bindings are one aligned table, a box per key and per joystick button: click it and press.
+- Settings with choices open their list right under the button. Numbers and text open for typing at the first click.
+- The tablet's help and messages are reworded in plainer language; long app names fit their tile.
+- **RightBaseTablet.exe is no longer in the release.** The desktop app stays in development. If 1.6.0 left RightBaseTablet.exe in the BetterGNS plugin folder, you can delete it.
+
+## 1.6.0
+
+- **The new Right Base Studios Maintenance Tablet** replaces the old tabbed window: a home screen of twelve apps in four groups (Flight, Avionics, Setup, Maintenance), a status bar with each GPS, its fix, the aircraft and the time, and pages where the selected setting is explained and changed with keys along the bottom. Per-unit settings (sensors, CDI / HSI, crossfill, airways, brightness, screen windows) have a GPS 1 / GPS 2 picker. Checklists, key and button bindings, screen windows, GPS failures, SimBrief, updates and support all moved over.
+- **Live link**: while X-Plane runs BetterGNS, RightBaseTablet shows the plugin's own pages (units, aircraft, failures, bindings) and every change applies at once, as on the in-sim tablet. It links only on this computer.
+- **RightBaseTablet, the maintenance tablet on the desktop** (Windows): the same pages without X-Plane running. It finds each X-Plane (its own list, Steam libraries, or a folder you add), edits BetterGNS's settings and checklists in its files, and installs, updates, repairs, rolls back or removes BetterGNS from the release feed while X-Plane is closed. Your settings files stay through all of them. It comes in the BetterGNS plugin folder as RightBaseTablet.exe.
+- **Roll back**: Updates can install the release before the newest one, and only that one.
+- **BetterGNS.ini is written from one description of every setting**, the groundwork for the new maintenance tablet and its desktop app. Each setting now has a one-line explanation and its allowed values above it. Keys from older versions are still read, and keys this version doesn't know are kept instead of being dropped.
+
+## 1.5.0
+
+- **A second unit with no X-Plane GPS behind it keeps its own flight plan**: hardware stacks that add a 430 to an aircraft whose panel has one GNS (GPS 2 drawn by BetterGNS alone) got nothing into X-Plane's copilot flight plan, so crossfill, stored plans and entered waypoints all came up empty there. BetterGNS now keeps that unit's plan and flies it itself: waypoint sequencing, DTK, distance, cross-track and the CDI on the unit, loaded procedures included. X-Plane's own instruments get no GPS 2 needle from it. The log says "no X-Plane GPS behind this unit".
+
+## 1.4.0
+
+- **Flight plan catalog of 19 numbered slots**, as on the real unit: stored plans live in Output/FMS plans/BetterGNS as FPL01 .. FPL19, each row shows its number, USED + EMPTY make 19, and storing or copying takes an empty slot ("STORED AS FPL 03", "COPIED TO FPL 05"; "FLIGHT PLAN CATALOG FULL" when none is left). X-Plane's and SimBrief's own .fms files no longer flood the catalog; load them with AUX Flight Plan Import. Plans stored by earlier versions stay in Output/FMS plans and load the same way.
+
+## 1.3.0
+
+- **Approaches flown from X-Plane's approach plan**: the map now draws the loaded approach's legs (the leg flown in magenta), the NAV page's from and to waypoints follow it, and the FPL page marks the approach leg being flown, final and missed approach included.
+- **DME arcs and RF legs** are drawn as arcs on the map, not straight lines.
+- **An approach flown into from the flight plan becomes active**, as with Activate Approach: no false "Approach is not active", and on an ILS the CDI switches to VLOC by itself on final.
+- **Direct-To from the FPL page**: the waypoint under the cursor is taken as it is, with no Duplicate Waypoints window; a fix of the loaded approach is flown to inside the approach, which then carries on.
+- **Direct-To another airport** makes it the airport for procedures: PROC opens on Select Approach? for it.
+- **FPL distances**: CUM no longer counts the way back to a Direct-To's start, nor a trip to the destination airport and back before its approach; a fix shared by the end of a departure and the start of an arrival is listed once, and no longer raises "Steep turn ahead".
+- **Supply voltage**: the unit no longer reads more than the aircraft's highest bus voltage, so it browns out and goes dark on a drained battery in aircraft where it stayed lit, and no longer over-reads 24 V systems. Every power change is in the log.
+- **Crossfill**: the plan sent to the other unit always names its real departure and destination; if X-Plane still takes nothing from it, it is sent again without its procedures.
+- **Stored flight plans**: Copy Flight Plan? says which catalog number the plan went to, and the catalog opens on it.
+- **VLOC window**: a localizer's runway comes from its course (KBUR's IBUR is RW08, not RW26), with a leading zero for single-digit runways.
+- **430 COM/VLOC column**: the last frequency digit is no longer cut by the map and the column's right border is whole. **530 NAV page**: the DTK and DIS corners sit on black, the map no longer draws over them.
+
+## 1.2.0
+
+- **The unit follows its supply voltage**: it runs on 10 to 40 V whatever the aircraft's system. Below 11 V the backlight sags and drops out for moments; below 9 V the screen goes dark (X-Plane's own screen no longer stays lit on a flat battery), and once the supply is back above 10 V the unit starts again from its power-up pages.
+- **Self-test drives the instruments**: while the power-up Instrument Panel Self-Test page is up, the unit's CDI shows half scale left, the glideslope half scale up, TO, and the flags out of view, as the page asks the pilot to check; X-Plane takes the needles back on OK?. (While one unit is on that page, the other GPS's needles hold still: X-Plane has one switch for both.)
+
+## 1.1.0
+
+- **Loading a departure keeps the leg being flown**, as the real unit does: the course changes only when the pilot uses Activate Leg? (or Direct-To). Arrivals and approaches already worked this way.
+- **Self-test fuel capacity** comes from the aircraft, as from fuel sensors wired to the unit, and was read in the wrong unit (a 65 gal aircraft showed 29.5 gal, less than its fuel on board). With the aircraft giving it, the field can no longer be changed by hand.
+- **No streets on the map**: local roads (residential, service and parking-lot roads) are no longer drawn; freeways, national and local highways and railways stay. They still bridge the gaps in the main roads, and neither X-Plane's road tiles nor the base map packs store them any more (the Poland pack: 1.8 to 1.5 MB).
+- **Map runways as on the real unit**: airports show their runways from the 5 nm range in (was 3 nm), each end's number in a white box beyond the threshold at every range that shows them (was 1 nm and closer), a dashed centre line once the strip is wide. The localizer course feathers are gone from the map: the real unit has no localizer symbol.
+- **SUSP at the missed approach point**: the log now records every change of X-Plane's waypoint sequencing ("GPS 1 sequencing SUSP (to RW25)"): the real unit suspends at the missed approach point until OBS, and X-Plane's GPS has that state. The end-to-end flights now fly it: SUSP and a FROM flag over the MAP, the final course kept, OBS for the missed approach.
+- **Steep turn ahead** no longer fires for X-Plane's leg from the end of the missed approach to the airport.
+
+## 1.0.0
+
+The first major version. The 530W and 430W now look and behave like the real units across their pages and flows, checked screen by screen against the real unit's trainer, and three whole IFR flights now run as end-to-end tests.
+
+
+- **Roads**: where X-Plane drops a main road to a lower class for a short stretch (up to 5 km between two pieces of it), the map keeps it in the main road's class, so national roads and freeways no longer show in pieces at the longer ranges. Longer downgrades in X-Plane's data still show as gaps.
+- **Roads, less clutter**: no road runs through a map name or a waypoint symbol (the roads under them are taken out); freeways are a double line only up to the 10 NM range, one line wider out.
+- **roadcheck**: an optional last argument draws only the higher classes.
+- **Base map (prototype)**: roads from Overture Maps (tools/basemap/overture.py fetches a region from its public release) and railways from OpenStreetMap, built ahead of time by tools/basemap/build.mjs into small pack files (Poland and its borders: 1.8 MB). Road density follows the unit's worldwide basemap where its data is richest ("National and State level roads, plus some local roads in or near urban areas"): local roads only within a circle round each OSM city and town, sized by population. Four range levels and route numbers; one class per numbered road, pieces joined straight through junctions, and where a railway track or a carriageway runs beside a longer kept line only its own stretches stay (city railways drew as thick tick ladders). Where a pack in the plugin's basemap folder covers a tile, the map draws it instead of X-Plane's roads: whole roads of one class, divided roads as one line. No pack ships yet. Data © OpenStreetMap contributors and Overture Maps Foundation (ODbL).
+- **Map roads at 35 and 50 nm**: the map took its road tiles from its whole diagonal, so at 35 nm and up it often went over the tile limit and drew no roads at all (central Warsaw, Katowice); it now takes them from its farthest corner. tools/basemap/render renders the base map at 18 busy places in Poland, 2 to 150 nm, in one scenario run.
+- **Departure loaded on the ground**: loading a SID while the first leg was flown left the leg to the destination active, so the SID was skipped; its first leg is now the active one.
+- **Airway spelled on the knobs**: the airway's last character was dropped (V25 was read as V2: "RZS NOT ON V2"). Typing it on the keyboard was right before too.
+- **Approach runway**: an approach whose name carries a letter after the runway (RNAV 28L Y) wrote the destination runway as RW28LY, which X-Plane does not know; it is RW28L now.
+- **Missed approach point at a fix** (KMRY RNAV 28L Y: UTUYA): the missed approach point was taken to be the runway. Now it is read from the procedure. The FPL page marks the missed approach and its hold, the map draws no turn at the missed approach point, and "Steep turn ahead" no longer fires for the turn to the leg after a hold.
+- **End-to-end flights** (scripts\build.ps1 e2e): three whole IFR flights on X-Plane's own data (EPWA-EPKK, KLGB-KMRY, EPKK-EPRZ). Every entry is made on the knobs as a pilot makes it. Each flight is then flown at high speed: SID, airways, STAR, approach, missed approach, vectors to final, ATC shortcuts and a diversion. tests/e2e/README.md lists them and the commands they use.
+

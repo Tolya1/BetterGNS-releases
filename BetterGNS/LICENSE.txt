@@ -1,0 +1,39 @@
+BetterGNS Software License (Freeware)
+Copyright (c) 2026 Right Base Studios — Marcin "Tolya" Kalinowski. All rights reserved.
+
+1. GRANT OF LICENSE
+   BetterGNS is provided free of charge for personal, non-commercial use with
+   X-Plane flight simulator software. You may download, install, and run
+   BetterGNS on computers you own or control for personal flight simulation.
+
+2. RESTRICTIONS
+   Without prior written permission from the copyright holder, you may not:
+   - Redistribute, mirror, or re-upload BetterGNS (in whole or in part) on
+     third-party websites, file hosts, or plugin packs;
+   - Bundle BetterGNS with commercial or payware aircraft, scenery, or
+     hardware products;
+   - Sell, rent, lease, sublicense, or charge a fee for BetterGNS;
+   - Reverse engineer, decompile, or modify the distributed binaries.
+
+3. NOT FOR REAL-WORLD AVIATION USE
+   BetterGNS is a flight-simulation entertainment and training aid only.
+   It is NOT certified, approved, or suitable for real-world aircraft
+   navigation, flight planning, terrain avoidance, or situational awareness.
+   Never use BetterGNS or its navigation data for real-world flight.
+
+4. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+   THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+   THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE
+   USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+5. THIRD-PARTY COMPONENTS & DATA
+   - Barlow font: SIL Open Font License 1.1 (see Barlow-OFL.txt).
+   - Worldwide city coordinates (data/cities.txt): Natural Earth 10m Populated
+     Places (Public Domain).
+   - Garmin, GNS 430, GNS 530, GNS 430W, and GNS 530W are trademarks of
+     Garmin Ltd. X-Plane is a trademark of Laminar Research. BetterGNS is an
+     independent project and is not affiliated with or endorsed by Garmin Ltd.
+     or Laminar Research.
